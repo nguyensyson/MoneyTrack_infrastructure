@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+
+# Chứa secret, không commit
+*.tfvars
+!*.tfvars.example
